@@ -19,6 +19,7 @@ dependencies:
   pdf: ^3.11.1
   mobile_scanner: ^6.0.2
   collection: ^1.18.0
+  crypto: ^3.0.3
 
 dev_dependencies:
   flutter_test:
